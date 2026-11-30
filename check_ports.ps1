@@ -1,0 +1,1 @@
+Get-PnpDevice -Class Ports | Format-List FriendlyName, InstanceId, Status, Class
